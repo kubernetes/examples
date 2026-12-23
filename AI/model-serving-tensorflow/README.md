@@ -38,11 +38,11 @@ This example demonstrates how to deploy a TensorFlow model for inference using [
 ```bash
 
 # Apply manifests
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/pv.yaml
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/pvc.yaml
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/deployment.yaml
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/service.yaml
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/ingress.yaml  # Optional
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/pv.yaml
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/pvc.yaml
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/deployment.yaml
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/service.yaml
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/ingress.yaml  # Optional
 ```
 
 ---
@@ -112,11 +112,11 @@ kubectl logs deployment/tf-serving
 ## 🧹 Cleanup
 
 ```bash
-kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/ingress.yaml  # Optional
-kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/service.yaml
-kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/deployment.yaml
-kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/pvc.yaml
-kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/ai/model-serving-tensorflow/pv.yaml
+kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/ingress.yaml  # Optional
+kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/service.yaml
+kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/deployment.yaml
+kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/pvc.yaml
+kubectl delete -f https://raw.githubusercontent.com/kubernetes/examples/refs/heads/master/AI/model-serving-tensorflow/pv.yaml
 
 ```
 
